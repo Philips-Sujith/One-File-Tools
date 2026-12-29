@@ -4013,6 +4013,26 @@
       "status": "live"
     },
     {
+      "id": "typing-speed-test",
+      "name": "Typing Speed Test",
+      "shortDescription": "Measure your typing speed (WPM) and accuracy with 15s, 30s, and 60s timed tests.",
+      "longDescription": "## Typing Speed Test\n\nA self-contained, client-side typing speed and accuracy test with 15-second, 30-second, and 60-second modes. Starts timing on your first keystroke, highlights correct and incorrect characters with non-color cues, blocks paste and drop, and saves your best WPM per mode locally.",
+      "category": "text",
+      "tags": [
+        "accuracy",
+        "speed test",
+        "typing",
+        "wpm"
+      ],
+      "techStack": [
+        "CSS3",
+        "HTML5",
+        "Vanilla JS"
+      ],
+      "difficulty": "Easy",
+      "status": "live"
+    },
+    {
       "id": "unicode-inspector",
       "name": "Unicode Inspector",
       "shortDescription": "Inspect every character's Unicode code point, UTF-8/UTF-16 bytes, category, and escape sequences.",
